@@ -1,4 +1,8 @@
-社区使用的是 Flarum 作为后台，相关文档如下：
+社区使用的是 Flarum 作为后台，
+
+Base URL: [https://forum.growth.ren/](https://forum.growth.ren/)
+
+相关文档如下：
 
 # Using the API
 
