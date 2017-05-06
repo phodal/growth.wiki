@@ -8,24 +8,30 @@ Every Flarum forum exposes a publicly-accessible JSON API that can read and writ
 
 The API uses token-based authentication. Some endpoints do not require authentication. You can retrieve a token from the `/api/token` endpoint:
 
- <code class="hljs http">POST /api/token HTTP/1.1
+```
+POST /api/token HTTP/1.1
 
 {
     "identification": "Toby",
     "password": "pass7word"
 }
+```
 
+```
 HTTP/1.1 200 OK
 
 {
     "token": "YACub2KLfe8mfmHPcUKtt6t2SMJOGPXnZbqhc3nX",
     "userId": "1"
-}</code> 
+}
+```
 
 You can then pass the token in an Authorization header in subsequent requests:
 
- <code class="hljs http">GET /api/forum HTTP/1.1
-Authorization: Token YACub2KLfe8mfmHPcUKtt6t2SMJOGPXnZbqhc3nX</code> 
+```
+GET /api/forum HTTP/1.1
+Authorization: Token YACub2KLfe8mfmHPcUKtt6t2SMJOGPXnZbqhc3nX
+```
 
 ## Forum
 
